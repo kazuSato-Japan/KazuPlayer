@@ -219,7 +219,8 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <section class="f" id="p-sound">
 <h3><span class="ja">音質（EQ・音の補正）</span><span class="en">Sound quality (EQ)</span></h3>
 <div class="ja"><span class="where">右上の⚙→「音質」／「再生中」の「︙」→「音質（EQ・音の補正）」</span>
-<ul><li>「イコライザー（10バンド）」</li>
+<ul><li><b>「シーンで選ぶ」</b>（v5.0.2、いちばん上）：場面（車・電車・スマホのスピーカー・部屋のBGM・ヘッドホン・夜・歌をはっきり）を選ぶと、EQ・クロスフィード・広がり・低音補強・ラウドネスがまとめて切り替わります。選んでいる間は出力先ごとの自動切り替えを止め、「元に戻す」で選ぶ前の音に戻せます</li>
+<li>「イコライザー（10バンド）」</li>
 <li>「出力先ごとに音を自動で切り替え」：スピーカー／Bluetooth／有線で、別の EQ を自動で使う</li>
 <li>「音の補正」「空間・低音」：低音補強・ステレオの広がり・クロスフィード・セリフ強調・夜間モード</li>
 <li>「音量をそろえる（ReplayGain）」</li>
@@ -227,6 +228,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <p class="tip">ここでの音の補正は聴くときだけです（曲ファイルは変わりません）。書き出しで「今の音の補正をかける」を選んだときだけファイルに入ります。</p></div>
 <div class="en"><span class="where">⚙ at the top right → Sound quality / Now playing “︙” → Sound quality (EQ, adjustments)</span>
 <ul><li>Equalizer (10 bands)</li>
+<li><b>“Choose by scene”</b> (v5.0.2, at the top): pick a situation (car, train, phone speaker, background music at home, headphones, night, clear vocals) and the EQ, crossfeed, width, bass boost and loudness switch together. While a scene is selected, automatic switching per output is paused; “Undo” returns to the sound before you chose it.</li>
 <li>Automatic switching per output: a different EQ for speaker / Bluetooth / wired</li>
 <li>Adjustments and space/bass: bass boost, stereo width, crossfeed, dialogue boost, night mode</li>
 <li>Volume levelling (ReplayGain)</li>
@@ -308,7 +310,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li>「5. 楽譜にする」：楽譜（自動採譜）</li>
 <li>「6. 仕上げる」：マスタリング／音を整えて書き出す（音の診断・聞こえ方もここから）</li>
 <li>「7. 出す」：歌詞動画（テロップ）を作る／字幕（.srt）を書き出す／ショート縦動画（サビを自動で切り出す）／歌詞を曲ファイルに埋め込む／作品カード</li></ol>
-<p><b>この曲に入れた直し</b>：直しを入れた曲では、その下に「この曲に入れた直し」が出ます：どの画面で入れた直しも、曲の時間の上に色分けして1枚で見られ、直しは上の丸い印と色の帯で出ます（どんなに短い傷の直しも見える太さ。曲の音量の形は、傷を探していない曲でも出ます）。丸い印や「入れた直しの一覧」の行を押すと、その所の「直す前」「直した後」「変わった音だけ」と波の形で聴き比べられます。「書き出す前に全部確かめる」で、書き出す曲を作って、直しの1つずつで音が本当に変わったかを調べ、✓（変わった音の大きさ）か ⚠ で出します。ほかの所を押すとその所から聴けます。色の説明の行の「開く」で、その直しを入れた画面へ移れます。「曲全体」の「▶ 元の曲」「▶ 直した後」で、全部入れた仕上がりを、書き出す前に元の曲と聴き比べられます（書き出しと同じ作り方）。「直しだけ書き出す（マスタリングなし・元の曲は残す）」で、マスタリングなしの曲をここから書き出せます。</p>
+<p><b>この曲に入れた直し</b>：直しを入れた曲では、その下に「この曲に入れた直し」が出ます：どの画面で入れた直しも、曲の時間の上に色分けして1枚で見られ、直しは上の丸い印と色の帯で出ます（どんなに短い傷の直しも見える太さ。曲の音量の形は、傷を探していない曲でも出ます）。丸い印や「入れた直しの一覧」の行を押すと、その所の「直す前」「直した後」「変わった音だけ」と波の形で聴き比べられます。「書き出す前に全部確かめる」で、書き出す曲を作って、直しの1つずつで音が本当に変わったかを調べ、✓（変わった音の大きさ）か ⚠ で出します。あわせて、直した所の外が元の曲と同じままかも、左右別々に数字で比べて出します（外が変わっていれば ⚠）。ほかの所を押すとその所から聴けます。色の説明の行の「開く」で、その直しを入れた画面へ移れます。「曲全体」の「▶ 元の曲」「▶ 直した後」で、全部入れた仕上がりを、書き出す前に元の曲と聴き比べられます（書き出しと同じ作り方）。「直しだけ書き出す（マスタリングなし・元の曲は残す）」で、マスタリングなしの曲をここから書き出せます。</p>
 <p><b>保存と書き出し</b>：直しは入れたときにアプリに保存されます（書き出さなくても消えません。元の曲のファイルは変わりません）。画面ごとに書き出す必要はなく、曲のファイルにするのは最後に1回、「マスタリング」の「この仕上がりで書き出す」で、どの画面の直しも全部入ります。「この曲に入れた直し」には、最後の書き出しのあとに直しを変えたか（書き出し直しが要るか）と、「マスタリングで仕上げて書き出す（直しを全部入れる）」のボタンが出ます。</p>
 <p>いちばん上の「次にやること」に、この曲で次にやるとよいことが1つ出ます（押すとその画面を開きます）。おすすめの順番は（v4.0 から）、歌詞を貼る → まとめて準備（傷を探す・歌を取り出す・歌詞に時刻を付ける・楽譜と歌い間違い探しを1回で）→ 見つかった傷を直す → 歌の部分修正 → ハモリを足す → 楽器・ドラムの直し → 構成 → 音の診断 → マスタリング → 歌詞動画 → 公開準備 です。押す順の手順は<a href="guide.html">使い方ガイド</a>にあります。傷は歌詞も解析も要らず数分で済むので先に（作業は1つずつ動くので、30分ほどの解析の前に。傷の無い音で、歌の直しを聴き比べられます。歌の直し・AIで歌い直す・楽器・ドラムの直し・ハモリは、傷を直した曲から作ります（試し聴きも書き出しも））。楽器・ドラムの直しは歌の部分修正と同じ解析を使うので、作り直しは要りません。ハモリは直した後の歌から作るので、歌・楽器の直しの後に。歌の直し・楽器・ドラムの直し・ハモリ・マスタリングは「この曲ではやらない（次へ）」で飛ばせ、「「次にやること」の済み・飛ばしを戻す」で戻せます。</p>
 <p class="tip">後ろで作業している間は、右上に進み具合と残りの見込みが出ます。押すとその画面を開きます。時間のかかる作業は、始める前に「かかる時間」（この曲での見込み。このスマホで前にかかった速さを覚えて使います）、動いている間は「経過」「残り約○分」が出ます。</p></div>
@@ -320,7 +322,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li>5. Sheet music: Sheet music (automatic transcription)</li>
 <li>6. Finish: Mastering, Polish and export (sound check and listening check are here too)</li>
 <li>7. Release: Make a lyric video (captions), Export subtitles (.srt), Short vertical video (finds the chorus automatically), Embed lyrics in the song file, Work card</li></ol>
-<p><b>Fixes in this song</b>: on songs with fixes this card appears below “Next step”: every fix from every screen is shown in colour along the song’s timeline. The fixes appear as round markers and coloured bands (even the shortest glitch repair is visible; the song’s loudness shape is shown even if you have not scanned for glitches). Tap a marker or a row of “List of fixes” to compare “Before”, “Fixed” and “Changed sound only” with the waveform. “Check everything before exporting” builds the export and checks, fix by fix, that the sound really changes, showing ✓ (with the size of the change) or ⚠. Tapping elsewhere plays from that point. “Open” on a legend row jumps to the screen where that fix was made. “Whole song” ▶ Original / ▶ Fixed lets you compare the finished result with the original before exporting (built exactly like the export). “Export fixes only (no mastering, keep the original)” exports a song without mastering from right here.</p>
+<p><b>Fixes in this song</b>: on songs with fixes this card appears below “Next step”: every fix from every screen is shown in colour along the song’s timeline. The fixes appear as round markers and coloured bands (even the shortest glitch repair is visible; the song’s loudness shape is shown even if you have not scanned for glitches). Tap a marker or a row of “List of fixes” to compare “Before”, “Fixed” and “Changed sound only” with the waveform. “Check everything before exporting” builds the export and checks, fix by fix, that the sound really changes, showing ✓ (with the size of the change) or ⚠. It also compares everything outside the fixed spots with the original song, left and right separately, and shows it in numbers (⚠ if the outside changed). Tapping elsewhere plays from that point. “Open” on a legend row jumps to the screen where that fix was made. “Whole song” ▶ Original / ▶ Fixed lets you compare the finished result with the original before exporting (built exactly like the export). “Export fixes only (no mastering, keep the original)” exports a song without mastering from right here.</p>
 <p><b>Saving vs exporting</b>: fixes are saved in the app as you make them (they stay even if you don’t export; the original file is not changed). You don’t need to export on each screen — make the song file once at the end with “Export with this result” in “Mastering”, which includes the fixes from every screen. “Fixes in this song” shows whether you changed fixes after the last export, and has a “Finish with mastering and export (all fixes included)” button.</p>
 <p>“Next step” at the very top suggests one thing to do next for this song (tap to open it). The recommended order (v4.0+) is: paste lyrics → Prepare everything (glitch check, vocal isolation, lyric timing, score and mis-sung check in one run) → fix glitches found → Partial vocal fix → add harmony → instrument &amp; drum fixes → structure → sound check → mastering → lyric video → release prep. Step-by-step: <a href="guide.html">how-to guide</a>. Vocal, instrument and drum fixes and harmony are made from the glitch-fixed song (in previews and in the export).</p>
 <p class="tip">While a job runs in the background, its progress shows at the top right; tap it to open that screen.</p></div>
@@ -390,6 +392,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><b>傷の位置の図</b>：曲全体の音量の形の上に、傷の位置が縦の線で出ます（赤＝はっきりしたプチッ、橙＝かすかな候補、青＝音の抜け。細い線＝今の再生位置）。線を押すと、図のすぐ下で聴き比べが開きます。直しに入れた傷は、図の下に緑の丸（入れた所は緑の帯）が付き、一覧の行に「✓ 直しに入れてあります」と出ます。「選んだ傷を直しに入れる」の数は、まだ入れていない傷だけを数えます</li>
 <li>▶：その傷の前後 1.5秒の<b>聴き比べ</b>が（図のすぐ下に）開き、直す前から鳴ります。「▶ 直す前」「▶ 直した後」「▶ 変わった音だけ」（直して取り除いた音を大きくして）を、鳴っている間に押すと<b>同じ所のまま切り替わります</b>（くり返し鳴ります）。下に傷の所の波の形（赤＝直す前・青＝直した後、色の帯＝直した所）。プチッは 1000分の2秒ほどなので、波の形のとがりと「変わった音だけ」で確かめられます</li>
 <li>「全部つける」「全部消す」でまとめて選べます。「選んだ傷を直しに入れる」：プチッと 30ms までの抜けは前後の音から作った音で埋め（プチッは 2.4ms だけ）、長い抜けは曲の中のいちばん似た所から借りて貼ります</li></ul>
+<li><b>わざと残す</b>（v5.0.2）：曲の個性として入れた傷（グリッチ・ノイズ・テープの切れなど）は、一覧の「残す」を押すと「わざと残す所」になり、「おまかせ」では直しません（直しに入っていれば外します）。「おまかせ」の一覧で外した傷も、次からは直しません。「残す所の印を全部消す」で戻せます。印は曲ごとに覚え、元の曲には書きません</li>
 <p><b>2. 所を選んで直す</b>（耳で気になった所・音量の山や谷・音のとび）</p>
 <ul><li>上の再生ボタン・「−3秒」「+3秒」で曲を流し、直したい所で「今の位置を始まりに」「今の位置を終わりに」を押します。「−」「＋」で 0.01秒ずつ動かせます。見つけた傷の「選ぶ」でも入ります</li>
 <li>どの音を直すか：「全部（全パート一緒に）」は曲そのものを直します。「歌」「ベース」「ドラム」「その他」は、音を4つに分けて、そのパートだけを直します（上位版の部品が要ります。1か所 6秒まで）</li>
@@ -417,6 +420,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><b>Glitch map</b>: the glitches are shown as vertical lines over the loudness shape of the whole song (red = clear click, orange = faint candidate, blue = dropout; thin line = playback position). Glitches already in your fixes get a green dot below the map (the fixed spot is a green band) and “✓ Already in your fixes” in the list; the count on “Add selected glitches to the fixes” only counts the ones not yet added. Tap a line to open the comparison right below the map</li>
 <li>▶ opens a <b>comparison</b> of 1.5 s around the glitch (right below the map), starting with the original. Tap “▶ Before”, “▶ After” or “▶ Only what changed” (what the fix removed, made louder) while it plays to <b>switch at the same spot</b> (it loops). Below is the waveform (red = before, blue = after, shaded band = the fixed spot). A click lasts about 2 thousandths of a second, so check the spike and “Only what changed”</li>
 <li>“Select all” / “Clear all” select them in one go. “Add selected glitches to the fixes”: clicks and dropouts up to 30 ms are filled with sound made from before and after (clicks only 2.4 ms); longer dropouts are patched from the most similar spot in the song</li></ul>
+<li><b>Keep on purpose</b> (v5.0.2): for glitches you put in as part of the song’s character (glitches, noise, tape cuts), press “Keep” in the list. It becomes a “spot to keep” and “Do it for me” will not fix it (if it was already in the fixes, it is removed). A glitch you remove from the “Do it for me” list is not fixed next time either. “Clear all keep marks” undoes this. The marks are saved per song and never written into the original song.</li>
 <p><b>2. Pick a spot and fix it</b> (a glitch you heard, a volume peak or dip, a skip)</p>
 <ul><li>Play the song with the play button / “−3 s” / “+3 s” at the top and tap “Set start here” and “Set end here”. “−” and “＋” move the edges by 0.01 s. “Pick” on a found glitch also fills this in</li>
 <li>Which sound to fix: “All (all parts together)” fixes the song itself. “Vo”, “Bass”, “Drums” and “Other” split the sound into four and fix only that part (needs the advanced parts; up to 6 s per spot)</li>
@@ -546,7 +550,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <section class="f" id="c-master">
 <h3><span class="ja">マスタリング</span><span class="en">Mastering</span></h3>
 <div class="ja"><span class="where">「作る」→「マスタリング」／作品カードの「仕上げ」</span>
-<ul><li>目指す音：ジャンル（ポップ・J-POP・アニソン・ロック・EDM・ヒップホップ・バラード・アコースティック・ジャズ・ローファイ・クラシック・おまかせ）と雰囲気（自然・明るく・あたたかく・迫力・クリア・やわらかく）、または「お手本に近づける」（「スマホの曲から」で曲ごとに選べ、次も覚えています）</li>
+<ul><li>目指す音：ジャンル（ポップ・J-POP・アニソン・ロック・EDM・ヒップホップ・バラード・アコースティック・ジャズ・ローファイ・クラシック・おまかせ）と雰囲気（自然・明るく・あたたかく・迫力・クリア・やわらかく・バンド（楽器をはっきり）・歌を前に）、または「お手本に近づける」（「スマホの曲から」で曲ごとに選べ、次も覚えています）</li>
 <li>「🎧 流して測る」：YouTube などほかのアプリで流している曲を、お手本として測れます（音そのものは保存しません。Spotify など音を受け取れないアプリもあります）</li>
 <li>中身：周波数バランスを合わせる EQ・帯域ごとのコンプ・全体のコンプ・低音を真ん中に・左右の広がり・軽い歪み・音量合わせとトゥルーピークリミッター</li>
 <li>作った仕上がりを、同じ位置のまま元の音と切り替えて聴けます（音量をそろえて比べるので、大きさにだまされません）</li>
@@ -558,7 +562,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li>中身・キー・テンポ：全部・カラオケ（歌を抜く）・アカペラ（歌だけ）・パートを選ぶ、キー −6〜+6 半音、テンポ 0.80〜1.20倍（歌入りでもカラオケでも）</li>
 <li>書き出しのあと、つなぎ目のプチッ・足した音の大きさ・0dB を超えた山を点検して知らせます</li></ul></div>
 <div class="en"><span class="where">Create → Mastering / “Finish” on the work card</span>
-<ul><li>Target: a genre (pop, J-pop/anime, rock, EDM, hip-hop, ballad, acoustic, jazz, lo-fi, classical, auto) and a mood (natural, bright, warm, punchy, clear, soft), or “Match a reference” (pick per song from songs on your phone; remembered next time)</li>
+<ul><li>Target: a genre (pop, J-pop/anime, rock, EDM, hip-hop, ballad, acoustic, jazz, lo-fi, classical, auto) and a mood (natural, bright, warm, punchy, clear, soft, band (clear instruments), vocal forward), or “Match a reference” (pick per song from songs on your phone; remembered next time)</li>
 <li>“🎧 Play to measure”: measure a track playing in another app such as YouTube as the reference (only its sound profile is kept; some apps such as Spotify can’t be captured)</li>
 <li>What it does: matching EQ, multiband compression, glue compression, mono bass, stereo width, light saturation, loudness and a true-peak limiter</li>
 <li>Switch between the original and the result at the same position, at matched loudness</li>
