@@ -80,6 +80,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><a href="#c-harmony"><span class="ja">ハモリを足す</span><span class="en">Add harmony</span></a></li>
 <li><a href="#c-score"><span class="ja">楽譜（自動採譜）</span><span class="en">Sheet music</span></a></li>
 <li><a href="#c-check"><span class="ja">音の診断・聞こえ方</span><span class="en">Sound check &amp; listening check</span></a></li>
+<li><a href="#c-diag"><span class="ja">楽曲診断（評価と、そのまま仕上げ）</span><span class="en">Song diagnosis (evaluate, then finish)</span></a></li>
 <li><a href="#c-master"><span class="ja">マスタリング</span><span class="en">Mastering</span></a></li>
 <li><a href="#c-export"><span class="ja">音を整えて書き出す</span><span class="en">Polish and export</span></a></li>
 <li><a href="#c-video"><span class="ja">歌詞動画・字幕・歌詞の埋め込み</span><span class="en">Lyric video, subtitles, embedding</span></a></li>
@@ -219,7 +220,9 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <section class="f" id="p-sound">
 <h3><span class="ja">音質（EQ・音の補正）</span><span class="en">Sound quality (EQ)</span></h3>
 <div class="ja"><span class="where">右上の⚙→「音質」／「再生中」の「︙」→「音質（EQ・音の補正）」</span>
-<ul><li><b>「シーンで選ぶ」</b>（v5.0.2、いちばん上）：場面（車・電車・スマホのスピーカー・部屋のBGM・ヘッドホン・夜・歌をはっきり）を選ぶと、EQ・クロスフィード・広がり・低音補強・ラウドネスがまとめて切り替わります。選んでいる間は出力先ごとの自動切り替えを止め、「元に戻す」で選ぶ前の音に戻せます</li>
+<ul><li><span class="new">NEW v5.2.1</span> 「プロの音に寄せる」の目安を10ジャンルに増やしました（ロック・ハードロック・R&amp;B・シティポップ・EDM・ヒップホップ・J-POP・バラード・アコースティック・ポップ。ONE OK ROCK・藤井風・Vaundy・Avicii・Creepy Nuts・あいみょんの曲を足して測り直し）。おまかせは、曲と目安を1/3オクターブの細かさで比べて一番近いジャンルを選びます</li>
+<li><span class="new">NEW v5.2.0</span> <b>「プロの音に寄せる（曲ごとに自動）」</b>：再生する曲を測り、プロの曲（King Gnu・まつむらかなう・Official髭男dism・Ado・YOASOBI・Billie Eilish）を測った目安（ロック・J-POP・バラード・ポップ。おまかせなら一番近いもの）に、ずれの7割だけ EQ で近づけます（1つの帯で最大±6dB。16kHz は下げるだけ）。初めての曲は測るのに少しかかり、測り終わると自動でかかります。シーン・EQ と重ねてかかります</li>
+<li><b>「シーンで選ぶ」</b>（v5.0.2、いちばん上）：場面（車・電車・スマホのスピーカー・部屋のBGM・ヘッドホン・夜・歌をはっきり）を選ぶと、EQ・クロスフィード・広がり・低音補強・ラウドネスがまとめて切り替わります。選んでいる間は出力先ごとの自動切り替えを止め、「元に戻す」で選ぶ前の音に戻せます</li>
 <li>「イコライザー（10バンド）」</li>
 <li>「出力先ごとに音を自動で切り替え」：スピーカー／Bluetooth／有線で、別の EQ を自動で使う</li>
 <li>「音の補正」「空間・低音」：低音補強・ステレオの広がり・クロスフィード・セリフ強調・夜間モード</li>
@@ -227,7 +230,9 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li>「動画・映画の音」：5.1ch のステレオ化など</li></ul>
 <p class="tip">ここでの音の補正は聴くときだけです（曲ファイルは変わりません）。書き出しで「今の音の補正をかける」を選んだときだけファイルに入ります。</p></div>
 <div class="en"><span class="where">⚙ at the top right → Sound quality / Now playing “︙” → Sound quality (EQ, adjustments)</span>
-<ul><li>Equalizer (10 bands)</li>
+<ul><li><span class="new">NEW v5.2.1</span> “Match a pro sound” now has measured targets for 10 genres (rock, hard rock, R&amp;B, city pop, EDM, hip-hop, J-pop, ballad, acoustic, pop), adding songs by ONE OK ROCK, Fujii Kaze, Vaundy, Avicii, Creepy Nuts and Aimyon. Auto compares the song with each target at 1/3-octave detail and picks the closest</li>
+<li><span class="new">NEW v5.2.0</span> <b>“Match a pro sound (automatic per song)”</b>: measures the playing song and moves it by EQ 70% of the way toward a target measured from pro songs (King Gnu, Kanau Matsumura, Official HIGE DANdism, Ado, YOASOBI, Billie Eilish; Rock, J-POP, Ballad, Pop, or the closest one on Auto), up to ±6 dB per band (16 kHz is only reduced). A new song takes a moment to measure and applies automatically when done. It stacks with scenes and the EQ</li>
+<li>Equalizer (10 bands)</li>
 <li><b>“Choose by scene”</b> (v5.0.2, at the top): pick a situation (car, train, phone speaker, background music at home, headphones, night, clear vocals) and the EQ, crossfeed, width, bass boost and loudness switch together. While a scene is selected, automatic switching per output is paused; “Undo” returns to the sound before you chose it.</li>
 <li>Automatic switching per output: a different EQ for speaker / Bluetooth / wired</li>
 <li>Adjustments and space/bass: bass boost, stereo width, crossfeed, dialogue boost, night mode</li>
@@ -278,10 +283,26 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <h2><span class="ja">音を直す・仕上げるアプリとして</span><span class="en">Fixing and finishing your sound</span></h2>
 <p class="tip"><span class="ja">どの直しも、元の曲は変えません。直した曲は、同じフォルダに別の名前で保存します。計算はすべてスマホの中で、曲を外に送りません。</span><span class="en">No fix ever changes the original song. Results are saved in the same folder under a different name. Everything is computed on your phone; your songs are not uploaded.</span></p>
 
+<section class="f" id="c-v529">
+<h3><span class="ja">v5.2.5〜v5.2.9 の新しい点</span><span class="en">What's new in v5.2.5–v5.2.9</span><span class="new">NEW v5.2.9</span></h3>
+<div class="ja"><ul>
+<li><b>「作る」の工程の帯</b>：歌詞・準備・傷・歌・診断・仕上げ・出す のどこまで済んだかが1行で分かり、押すとその作業が開きます</li>
+<li><b>色</b>：アプリの色をロゴの青〜紫に統一しました。前のように曲のジャケットの色に合わせるときは、設定の「アクセントの色」で選べます</li>
+<li><b>EQ</b>：曲線の丸を指で上下に動かして決められます。丸を2回たたくと 0 に戻ります。帯ごとのつまみは、たたんだ中にあります</li>
+<li><b>部品を消すとき</b>：消す前に確かめの画面が出るようになり、使っている容量も出ます</li>
+<li><b>楽曲診断の AI 評価に「Claude API（自分のキー）」</b>：月の上限を円で決められ（初めは1,000円）、超える前に止まります。キーはスマホの中だけに保存されます。使った分は自分の Claude API の料金になります</li></ul></div>
+<div class="en"><ul>
+<li><b>Step bar in Create</b>: lyrics, prepare, glitches, vocals, check, finish and release in one row, showing how far this song has got. Tap a step to open it.</li>
+<li><b>Colors</b>: the app now uses the blue-to-purple of the logo. To follow the cover art as before, choose it in the accent color setting.</li>
+<li><b>EQ</b>: drag the dots on the curve; double-tap a dot to return it to 0. The per-band sliders are folded away.</li>
+<li><b>Deleting components</b>: the app now asks first, and shows how much storage they use.</li>
+<li><b>Claude API (your own key) for the AI review in Song diagnosis</b>: set a monthly cap in yen (1,000 yen at first); it stops before going over. The key stays on your phone, and usage is billed to your own Claude API account.</li></ul></div>
+</section>
+
 <section class="f" id="c-v5">
 <h3><span class="ja">v5.0.0 の新しい点</span><span class="en">What's new in v5.0.0</span><span class="new">NEW v5.0.0</span></h3>
 <div class="ja"><span class="where">「作る」タブのどの作業でも／楽譜の画面／「効果」「マスタリング」「書き出し」</span>
-<ul><li><b>3つのやり方</b>：作業の画面の一番上で「おまかせ」「自分で細かく」「何もしない（このまま）」を選びます。「おまかせ」はおすすめの値で、見つけた所を全部入れます（傷・歌の部分修正・ハモリ・マスタリング）。入れたものは一覧に出て、1つずつ「外す」ことができます。「自分で細かく」は今までどおり、1つずつ聴いて決めます。「何もしない」はその作業を飛ばします。選んだやり方は曲ごと・作業ごとに覚え、「作る」のカードに「おまかせ」「細かく」「飛ばした」の印が出ます。最初に出すやり方は、設定の「はじめに選ぶやり方」で決められます（初めは「おまかせ」）</li>
+<ul><li><b>3つのやり方</b>：作業の画面の一番上で「おまかせ」「自分で細かく」「何もしない」を選びます。「おまかせ」はおすすめの値で、見つけた所を全部入れます（傷・歌の部分修正・ハモリ・マスタリング）。入れたものは一覧に出て、1つずつ「外す」ことができます。「自分で細かく」は今までどおり、1つずつ聴いて決めます。「何もしない」はその作業を飛ばします。選んだやり方は曲ごと・作業ごとに覚え、「作る」のカードに「おまかせ」「細かく」「飛ばした」の印が出ます。最初に出すやり方は、設定の「はじめに選ぶやり方」で決められます（初めは「おまかせ」）</li>
 <li>構成・効果・トラック・楽器・ドラム・持ち込みは、どこにどうするかをあなたが決める作業なので、「おまかせ」で入れるものはありません（そう表示します。必要なときは「自分で細かく」）</li>
 <li><b>楽譜の広さ</b>：「直す」「パート」「ステレオ」の画面で、楽譜と操作の間のつまみを上下にドラッグすると、楽譜を広く・狭くできます（25%・50%・75%・全画面に吸い付きます）。「楽譜を広く」「狭く」「元の広さ」のボタンでも変えられ、画面ごとに覚えます</li>
 <li><b>ミキサー</b>（「効果」の画面の一番上）：歌・ドラム・ベース・その他の音量（−15〜+12dB）と左右を決めて「ミキサーを入れる」。書き出しで曲全体に入ります（「外す」で戻せます）</li>
@@ -290,7 +311,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><b>書き出しの用途</b>：「ふつう」「テレビ向け」（−24 LUFS・ピーク −1dBTP）「短縮版」（15〜60秒に切り出して終わりをフェードアウト）「ショート動画ループ」（終わりと始まりを1秒混ぜて、つなぎ目なく繰り返せます）。「歌・ドラム・ベース・その他を別々のファイルで全部」も選べます（直し・効果・構成を入れたあとの音から分けます。全部で10〜20分ほど）。映像つきの書き出しでは短縮版・ループは使えません</li>
 <li><b>見た目</b>：色・文字・余白・角の丸みの決まりをそろえ、押す所は 48dp 以上にしました。長い説明は「？」の中に入れています</li></ul></div>
 <div class="en"><span class="where">Any task on the Create tab / score screens / “Effects”, “Mastering” and export</span>
-<ul><li><b>Three ways</b>: at the top of each task screen choose “Do it for me”, “Do it in detail” or “Do nothing (as is)”. “Do it for me” adds everything it found with the recommended values (glitches, partial vocal fix, harmony, mastering) and lists it so you can remove items one by one. “Do it in detail” is the old way: listen and decide one by one. “Do nothing” skips the task. Your choice is remembered per song and per task, and the Create cards show “Auto”, “Detail” or “Skipped”. The first way offered is set in Settings → “How to start” (“Do it for me” at first).</li>
+<ul><li><b>Three ways</b>: at the top of each task screen choose “Do it for me”, “Do it in detail” or “Do nothing”. “Do it for me” adds everything it found with the recommended values (glitches, partial vocal fix, harmony, mastering) and lists it so you can remove items one by one. “Do it in detail” is the old way: listen and decide one by one. “Do nothing” skips the task. Your choice is remembered per song and per task, and the Create cards show “Auto”, “Detail” or “Skipped”. The first way offered is set in Settings → “How to start” (“Do it for me” at first).</li>
 <li>Arrangement, effects, tracks, instruments/drums and bringing in your own sound are about deciding where and what, so “Do it for me” adds nothing there (and says so). Use “Do it in detail” when you need it.</li>
 <li><b>Score size</b>: on “Fix”, “Parts” and “Stereo”, drag the handle between the score and the controls to make the score larger or smaller (it snaps to 25%, 50%, 75% and full screen). The buttons “Wider score”, “Narrower” and “Original size” do the same; the size is remembered per screen.</li>
 <li><b>Mixer</b> (top of “Effects”): set the volume (−15 to +12 dB) and pan of vocal, drums, bass and other, then press “Apply the mixer”. It goes onto the whole song when you export (“Remove” undoes it).</li>
@@ -547,10 +568,35 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li>Listening check: hear it like a phone speaker, cheap earbuds, a laptop, a car, a small speaker, the radio or one ear (shown at the top while on; tap to turn off)</li></ul></div>
 </section>
 
+<section class="f" id="c-diag">
+<h3><span class="ja">楽曲診断（評価と、そのまま仕上げ）</span><span class="en">Song diagnosis (evaluate, then finish)</span></h3>
+<div class="ja"><span class="where">「作る」→「楽曲診断（評価と、そのまま仕上げ）」</span>
+<ul><li><span class="new">NEW v5.1.0</span> 曲・歌・演奏・音・歌詞を5つの面（音楽／音／歌と演奏／言葉と世界観／届く力と個性）・約45項目で診断し、項目ごとにレベル（S〜D）と直す場所（SUNO で作り直す・傷の直し・歌詞の区切り・仕上げ）を出します。元の曲は変えません</li>
+<li>まとめ：完成度（仕上げで上げられる所）と届く力（主に作り直しで上がる所）、作り直すか・仕上げで直せるかの判断。もう一度診断すると、前から上がった・下がったを出します</li>
+<li>直す順番：① SUNO で作り直す（スタイル・除外・歌詞の区切りの指示文をコピー。歌詞の言葉は変えません）→ ② 傷を直す → ③ もう一度診断 → ④ 診断どおりに仕上げる</li>
+<li>診断どおりに仕上げる：マスタリングの上に、診断の直し（歌を前に・サ行・声の金属っぽさ・ギターのシャカシャカ・ベースの輪郭・ドラム・低い音を真ん中に・高音のざらつき・頭の無音・急な終わり・音の大きさ・サビの持ち上げ）が並び、1つずつ外せます（全部つける・全部消す・元に戻す）。書き出したあと仕上がりを測り、やりすぎなら弱めて1回だけ作り直します</li>
+<li>テンポやノリが途中で変わる曲、ジャンルが切り替わる曲は、狙いとして減点しません。ノリ・声質・長さなど好みが入る所は、レベルを付けず傾向だけを出します</li>
+<li>曲の流れの図（区間・気になる所・ショートに向く20秒）。押した所から聴けます。20秒は歌詞のショート動画の候補のいちばん上に出て、「この20秒の音」「サビから始まる短縮版」も書き出せます</li>
+<li>歌詞と世界観の AI 評価：端末の中の AI（Gemini Nano・対応機種だけ）／端末の中の AI（Gemma 4・約2.6GB を1回取得・どの機種でも・ネット不要）／Gemini API（自分の無料のキー）／ふだん使う AI アプリ（共有で渡して共有で戻す・コピーと貼り付けも）</li>
+<li>パートごとの項目には上位版の部品（音を4つに分ける部品）、メロディ・歌い回し・言葉の乗りには楽譜（「まとめて準備」）と時刻つきの歌詞が要ります</li></ul></div>
+<div class="en"><span class="where">Create → Song diagnosis (evaluate, then finish)</span>
+<ul><li><span class="new">NEW v5.1.0</span> Diagnoses the song, vocal, performance, sound and lyrics in 5 areas (music / sound / vocal and performance / words and world / reach and identity) and about 45 items, with a level (S–D) and where to fix each one (regenerate in SUNO, glitch fixes, lyric section tags, finishing). The original is not changed</li>
+<li>Summary: Finish (what finishing can raise) and Reach (mainly raised by regenerating), plus a verdict. Diagnose again to see what went up or down</li>
+<li>Order of fixes: ① Regenerate in SUNO (copy the style, exclude and section-tag instructions; the words are not changed) → ② Fix glitches → ③ Diagnose again → ④ Finish as diagnosed</li>
+<li>Finish as diagnosed: the diagnosis's fixes (vocal forward, sibilance, metallic voice, guitar fizz, bass outline, drums, centered low end, high-frequency grit, silence at the start, abrupt ending, loudness, chorus lift) appear at the top of mastering; each can be turned off (Select all, Clear all, Undo). After export the result is measured, and if a fix went too far it is weakened and redone once</li>
+<li>Tempo and feel changes and genre switches are treated as intentional. Where taste matters (groove, voice, length), only a trend is shown, without a level</li>
+<li>A song-flow chart (sections, points to check, 20 seconds suited to shorts); tap to listen. The 20 seconds become the top candidate for lyric short videos, and you can export just that audio or a short edit starting with the chorus</li>
+<li>AI evaluation of lyrics and world: on-device AI (Gemini Nano, supported phones), on-device AI (Gemma 4, a one-time 2.6 GB download, any phone, offline), the Gemini API (your own free key), or your usual AI app (share to it and share back, or copy and paste)</li>
+<li>Per-part items need the premium component (4-way splitter); melody, phrasing and word fit need a score ("Prepare all") and timed lyrics</li></ul></div>
+</section>
+
 <section class="f" id="c-master">
 <h3><span class="ja">マスタリング</span><span class="en">Mastering</span></h3>
 <div class="ja"><span class="where">「作る」→「マスタリング」／作品カードの「仕上げ」</span>
-<ul><li>目指す音：ジャンル（ポップ・J-POP・アニソン・ロック・EDM・ヒップホップ・バラード・アコースティック・ジャズ・ローファイ・クラシック・おまかせ）と雰囲気（自然・明るく・あたたかく・迫力・クリア・やわらかく・バンド（楽器をはっきり）・歌を前に）、または「お手本に近づける」（「スマホの曲から」で曲ごとに選べ、次も覚えています）</li>
+<ul><li><span class="new">NEW v5.2.2</span> 「おまかせ」と「この曲を測っておすすめを出す」は、音のバランスに加えて、曲のスタイルを AI（MAEST）で聞き分けて選びます。初めの1回だけ部品（約92MB）を取得し、初めての曲は1〜2分かかります。部品が取れないときは音のバランスだけで選びます</li>
+<li><span class="new">NEW v5.2.1</span> 測った目安を10ジャンルに増やしました。ハードロック・ラウド（ONE OK ROCK）・R&amp;B（藤井風）・シティポップ（Vaundy）を足し、EDM（Avicii）・ヒップホップ（Creepy Nuts）・アコースティック（あいみょん）を測った値に、ポップはプロの11曲の平均にしました。おまかせは1/3オクターブの細かさで一番近いジャンルを選びます。診断の「音のバランス」の範囲も、プロの12曲の幅にしました</li>
+<li><span class="new">NEW v5.2.0</span> ロック・J-POP・バラード・ポップの目安を、プロの曲（King Gnu・まつむらかなう2曲・Official髭男dism・Ado・YOASOBI・Billie Eilish）を測った値に作り直しました（YouTube から取った音は、YouTube で変わる分を割り戻し済み）。前の目安は 2kHz より上が 4〜5dB 明るすぎて、仕上げで高音が足されていました。「おまかせで仕上がりを作る」はこの4つから一番近いジャンルを選び、雰囲気は「自然」。低音の倍音を少し足して、スマホのスピーカーでも低音が聞こえるようにします</li>
+<li>目指す音：ジャンル（ポップ・J-POP・アニソン・ロック・ハードロック・ラウド・R&amp;B・シティポップ・EDM・ヒップホップ・バラード・アコースティック・ジャズ・ローファイ・クラシック・おまかせ）と雰囲気（自然・明るく・あたたかく・迫力・クリア・やわらかく・バンド（楽器をはっきり）・歌を前に）、または「お手本に近づける」（「スマホの曲から」で曲ごとに選べ、次も覚えています）</li>
 <li>「🎧 流して測る」：YouTube などほかのアプリで流している曲を、お手本として測れます（音そのものは保存しません。Spotify など音を受け取れないアプリもあります）</li>
 <li>中身：周波数バランスを合わせる EQ・帯域ごとのコンプ・全体のコンプ・低音を真ん中に・左右の広がり・軽い歪み・音量合わせとトゥルーピークリミッター</li>
 <li>作った仕上がりを、同じ位置のまま元の音と切り替えて聴けます（音量をそろえて比べるので、大きさにだまされません）</li>
@@ -559,10 +605,13 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><span class="new">NEW v4.0.2</span> 試し聴き・「この曲を測っておすすめを出す」・仕上がりは、この曲に入れた直し（傷・歌・楽器・ドラム・ハモリ・トラック・構成・効果）を全部入れた音で作ります。「元の音」も直しを入れた音（マスタリング前）です</li><li><span class="new">NEW v4.0.2</span> 「自分で決める（手動マスタリング）」：何もかけない所から、EQ（音色、±12dB）・圧縮・歪み・左右の広がり・低音を真ん中に、を自分で決めます。「自動の値から始める」でこの曲に合わせた値を入れてから直すこともできます。値は曲ごとに覚えます</li><li><span class="new">NEW v4.0.2</span> 区間ごとの調整（ここからこう）：「盛り上げる（サビ）」「落ち着かせる」「ラジオ風（細く）」、「くわしく」で低音（約150Hz より下）・声のあたり（約0.8〜4kHz）・左右の広がり・迫力を、その区間だけ足し引き</li><li>「この仕上がりで書き出す」：同じフォルダに <code>曲名_master</code> として保存（WAV・MP3）。この曲に入れた直し（傷・歌・楽器・ドラム・ハモリ）は全部入ります（直しを入れた曲を先に作るので、初めは数分長くかかります。試し聴きは元の曲で鳴ります）</li>
 <li><b>NEW v3.6.65</b> 「この曲を測っておすすめを出す」：周波数のバランス・強弱の幅・左右の広がり・音量（楽譜があればテンポ）から、ジャンル・雰囲気・強さ・音量のおすすめを理由付きで出します。「おすすめにする」で選ばれます</li>
 <li>「案を聴き比べる」：「控えめ」「作った案」「はっきり」を再生したまま切り替え。「細かく調整（上級者向け）」：EQ の帯ごと・圧縮・歪み・広がり・低音を真ん中に。「区間ごとの調整」：曲を流しながら区間を決め、その所だけ音量・明るさを変える（サビだけ大きく など）</li>
-<li>中身・キー・テンポ：全部・カラオケ（歌を抜く）・アカペラ（歌だけ）・パートを選ぶ、キー −6〜+6 半音、テンポ 0.80〜1.20倍（歌入りでもカラオケでも）</li>
+<li>中身・キー・テンポ：全部・カラオケ（歌を抜く）・アカペラ（歌だけ）・パートを選ぶ、パートごとに仕上げる（バンド：歌・ベース・バスドラは真ん中ではっきり、スネアはシャープ、ハットはくっきり、ギターなどは左右に広げてシャカシャカを抑える。v5.0.7）、キー −6〜+6 半音、テンポ 0.80〜1.20倍（歌入りでもカラオケでも）</li>
 <li>書き出しのあと、つなぎ目のプチッ・足した音の大きさ・0dB を超えた山を点検して知らせます</li></ul></div>
 <div class="en"><span class="where">Create → Mastering / “Finish” on the work card</span>
-<ul><li>Target: a genre (pop, J-pop/anime, rock, EDM, hip-hop, ballad, acoustic, jazz, lo-fi, classical, auto) and a mood (natural, bright, warm, punchy, clear, soft, band (clear instruments), vocal forward), or “Match a reference” (pick per song from songs on your phone; remembered next time)</li>
+<ul><li><span class="new">NEW v5.2.2</span> “Auto” and “Measure this song for a recommendation” now also use AI (MAEST) to recognize the song’s style, in addition to the sound balance. The part (about 92MB) is downloaded once; a new song takes 1–2 minutes. If the part can’t be downloaded, it chooses by sound balance only</li>
+<li><span class="new">NEW v5.2.1</span> Measured targets now cover 10 genres: added Hard rock/Loud (ONE OK ROCK), R&amp;B (Fujii Kaze) and City pop (Vaundy); EDM (Avicii), Hip-hop (Creepy Nuts) and Acoustic (Aimyon) now use measured values, and Pop is the average of 11 pro songs. Auto picks the closest genre at 1/3-octave detail. The diagnosis “Tone balance” range now spans the 12 pro songs</li>
+<li><span class="new">NEW v5.2.0</span> The Rock, J-POP, Ballad and Pop targets were rebuilt from measurements of pro songs (King Gnu, two by Kanau Matsumura, Official HIGE DANdism, Ado, YOASOBI, Billie Eilish), with YouTube's changes corrected for audio taken from YouTube. The old targets were 4–5 dB too bright above 2 kHz, so finishing added treble. “Auto master” picks the closest of these four genres with the “Natural” mood and adds a little bass harmonics so the bass is heard on phone speakers</li>
+<li>Target: a genre (pop, J-pop/anime, rock, hard rock/loud, R&amp;B, city pop, EDM, hip-hop, ballad, acoustic, jazz, lo-fi, classical, auto) and a mood (natural, bright, warm, punchy, clear, soft, band (clear instruments), vocal forward), or “Match a reference” (pick per song from songs on your phone; remembered next time)</li>
 <li>“🎧 Play to measure”: measure a track playing in another app such as YouTube as the reference (only its sound profile is kept; some apps such as Spotify can’t be captured)</li>
 <li>What it does: matching EQ, multiband compression, glue compression, mono bass, stereo width, light saturation, loudness and a true-peak limiter</li>
 <li>Switch between the original and the result at the same position, at matched loudness</li>
@@ -570,7 +619,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <li><span class="new">NEW v5.0.0</span> “Fine tuning” gains “De-esser”, “Tape feel”, “Center voice presence” and “Side high-frequency width”. Choose “Do it for me”, “Do it in detail” or “Do nothing” at the top; “Make the result automatically” goes from measuring to the result for export. Loudness choices show streaming guides (Apple Music −16; Spotify, YouTube, Amazon Music −14; TikTok and Instagram about −13; CD and club −9). The export “Purpose” offers For TV (−24 LUFS), Short version, Short-video loop and 4 separate part files.</li>
 <li><b>NEW v3.6.65</b> “Measure this song and recommend”: recommends a genre, character, strength and loudness with reasons, from the frequency balance, dynamic range, stereo width and loudness (and tempo if there is a score). “Use the recommendation” selects them</li>
 <li>“Compare versions”: switch between “Subtle”, “As made” and “Bold” while playing. “Fine-tune (advanced)”: each EQ band, compression, saturation, width, bass to center. “Per-section adjustments”: set a section while the song plays and change just its level and brightness (e.g. a louder chorus)</li>
-<li>Content, key and tempo: everything, karaoke (no vocal), a cappella (vocal only) or chosen parts; key −6 to +6 semitones; tempo 0.80–1.20× (with or without vocals)</li>
+<li>Content, key and tempo: everything, karaoke (no vocal), a cappella (vocal only) or chosen parts; "Finish each part (band)" (vocal, bass and kick clear in the center, sharp snare, clear hi-hats, guitars spread wide with their fizz tamed; v5.0.7); key −6 to +6 semitones; tempo 0.80–1.20× (with or without vocals)</li>
 <li>After export, joins, added-sound levels and peaks above 0 dB are checked and reported</li></ul></div>
 </section>
 
@@ -623,6 +672,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <tr><td>歌詞を歌に合わせる部品（MMS）約356MB</td><td>歌の部分修正の健康診断・楽譜の歌詞の位置・歌詞の時刻（正確になる）</td></tr>
 <tr><td>伴奏の楽器を書き起こす部品（MuScriptor）約223MB</td><td>楽譜の楽器パート（無くても使えます）</td></tr>
 <tr><td>コードを聞き取る部品（BTC）約13MB</td><td>楽譜のコード（無くても使えます）</td></tr>
+<tr><td>曲のスタイルを聞き分ける部品（MAEST）約92MB</td><td>マスタリングのおすすめ・おまかせ（無くても使えます）</td></tr>
 <tr><td>歌い直し AI 約1.8GB</td><td>「AIで歌い直す」・ハモリの「歌い直しAIで歌う」</td></tr></table>
 <p class="tip">傷・音量の直しは、「全部（全パート一緒に）」なら部品なしで使えます。</p></div>
 <div class="en"><span class="where">⚙ → Settings → Parts (premium: sheet music / Partial vocal fix), or from each screen</span>
@@ -632,6 +682,7 @@ document.documentElement.setAttribute("data-l",l);document.documentElement.lang=
 <tr><td>Lyric-to-vocal alignment (MMS), about 356MB</td><td>Partial vocal fix health check, lyric positions in the score, lyric timing (more accurate)</td></tr>
 <tr><td>Instrument transcription (MuScriptor), about 223MB</td><td>Instrument parts in the score (optional)</td></tr>
 <tr><td>Chord recognition (BTC), about 13MB</td><td>Chords in the score (optional)</td></tr>
+<tr><td>Song style recognition (MAEST), about 92MB</td><td>Mastering recommendation and Auto (optional)</td></tr>
 <tr><td>Re-singing AI, about 1.8GB</td><td>Re-sing with AI, and harmony “Sing with the re-singing AI”</td></tr></table>
 <p class="tip">Glitch &amp; volume fix works without any parts when “All (all parts together)” is selected.</p></div>
 </section>
